@@ -1,0 +1,53 @@
+[package]
+name = "claxon-fuzz"
+version = "0.0.1"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+
+[dependencies.claxon]
+path = "../.."
+
+# Keep this crate out of upstream's workspace (there is none) and standalone.
+[workspace]
+
+[[bin]]
+name = "decode_full"
+path = "fuzz_targets/decode_full.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "decode_header"
+path = "fuzz_targets/decode_header.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "decode_single_block"
+path = "fuzz_targets/decode_single_block.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "diff"
+path = "fuzz_targets/diff.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "decode_tags"
+path = "fuzz_targets/decode_tags.rs"
+test = false
+doc = false
+
+[[bin]]
+name = "decode_blocks"
+path = "fuzz_targets/decode_blocks.rs"
+test = false
+doc = false

@@ -1,0 +1,10 @@
+[package]
+name = "claxon-oracle"
+version = "0.0.1"
+publish = false
+edition = "2021"
+
+[dependencies]
+claxon = { path = "../.." }
+
+[workspace]

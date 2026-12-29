@@ -1,0 +1,9 @@
+project: savantenvs/claxon
+target: decode_full
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/decode_full/testsuite
+cmds:
+  - cmd: /mayhem/decode_full
+    libfuzzer: true
+    timeout: 5
